@@ -21,10 +21,12 @@ The 'NeuroAccess-Pipeline' directory contains the set of agents that encompass o
 ## Detailed Description
 
 #### Issue-Characterization
-The 'Issue-Characterization' directory contains two files and one folder:
+The 'Issue-Characterization' directory contains three files and two folders:
 - 'list-of-scs-with-neurodivergent-benefits' which contains the WCAG SCs identified that explicitly state benefits for neurodivergent users (for a total of 44 SCs). 
 - 'sc-to-dp-concrete-mapping' which portrays the 28 SCs for which a concrete mapping was established to DPs.
+- 'excluded_scs_rationale.md' lists the 21 WCAG SCs excluded from NeuroAccess and provides the rationale for each exclusion.
 - 'issues-definition-and-examples' contain one file for each category explaining the final definition of each issue, aside from giving an illustrative example for each of the categories. This document will provide deeper understanding what specific behaviors NeuroAccess agents will evaluate.
+- 'labelling-training' contains two files: (1) the presentation outlining the labelling instructions and emulator setup, and (2) the final version of the live document used for issue characterization, including the examples presented during training.
 
 #### NeuroAccess-Pipeline
 The 'NeuroAccess-Pipeline' directory contains three main subdirectories and one additional file:
